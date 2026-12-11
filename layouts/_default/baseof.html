@@ -31,7 +31,7 @@
 
         <h2>Subscribe</h2>
         <nav>
-          {{ with .OutputFormats.Get "RSS" -}}
+          {{ with site.Home.OutputFormats.Get "RSS" -}}
             <a href="{{ .Permalink | safeHTML }}"
               onclick="(function(btn){var z=document.createElement('script');document.subtomeBtn=btn;z.src='https://www.subtome.com/load.js';document.body.appendChild(z);})(this); return false;"
               value="Subscribe"
