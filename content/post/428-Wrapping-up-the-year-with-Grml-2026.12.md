@@ -1,7 +1,7 @@
 ---
 author: Chris Hofstaedtler
 categories: []
-date: Fri, 11 Dec 2026 12:00:00 +0200
+date: Fri, 11 Dec 2026 09:00:00 +0200
 layout: post
 slug: 428-Wrapping-up-the-year-with-Grml-2026.12
 title: Wrapping up the year with Grml 2026.12
